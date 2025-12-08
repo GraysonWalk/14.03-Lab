@@ -1,23 +1,11 @@
 extends layout
 
 block content
-  h1= title
-  p Welcome to #{title}
-  ol
-  each val in todos
-    li
-      span= val.task + ' - '
-      if val.completed > 0
-        span Completed
-      else
-        pan Not Completed
-      form(method='POST' action='/delete')
-        input(type='hidden', name='id', value=val.id)
-        button(type='submit') Delete
+  section.hero
+    img.hero-logo(src="/img/logo-dark.png")
+    h1.hero-title Downtown Donuts
+    p.hero-sub Freshly made since 1992
 
-  hr
-  h2 Add a new task
-  form(method='POST' action='/create')
-    label(for='task') Task:
-    input(type='text', name='task', id='task', required)
-    button(type='submit') Create Task
+    .hero-buttons
+      a.btn.primary(href="/menu") View Menu
+      a.btn.secondary(href="#") Order Online
