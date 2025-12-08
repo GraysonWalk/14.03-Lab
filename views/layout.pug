@@ -1,7 +1,15 @@
 doctype html
-html
+html(lang="en")
   head
-    title= title
-    link(rel='stylesheet', href='/stylesheets/style.css')
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Downtown Donuts
+    link(rel="stylesheet", href="/css/style.css")
+    link(href="https://fonts.googleapis.com/css2?family=Italianno&family=Montserrat:wght@400&display=swap" rel="stylesheet")
   body
-    block content
+    include partials/navbar
+
+    main
+      block content
+
+    include partials/footer
