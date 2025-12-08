@@ -1,16 +1,2 @@
 footer.footer
-  .footer-section
-    h4 Hours
-    p Mon–Fri: 6am–4pm
-    p Sat–Sun: 7am–3pm
-
-  .footer-section
-    h4 Visit Us
-    p 123 Main Street  
-    p Downtown, USA
-
-  .footer-section
-    h4 Follow Us
-    p Instagram / Facebook / TikTok
-
-  p.footer-copy © 2025 Downtown Donuts
+  p © 2025 Downtown Donuts
