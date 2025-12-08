@@ -1,21 +1,21 @@
 extends layout
 
 block content
-  section.comments
-    h2 Customer Comments
-    hr.divider
+  h2 Customer Comments
+  hr.divider
 
-    form.comment-form(action="/comments" method="POST")
-      label(for="name") Name
-      input#name(type="text" name="name" required)
+  form(action="/comments/create" method="POST")
+    label(for="name") Name
+    input(type="text" name="name" required)
+    label(for="message") Comment
+    textarea(name="message" required)
+    button.btn.primary(type="submit") Post Comment
 
-      label(for="message") Comment
-      textarea#message(name="message" required)
-
-      button.btn.primary(type="submit") Post Comment
-
-    .comment-list
-      each c in comments
-        .comment
-          h4 #{c.name}
-          p #{c.message}
+  .comment-list
+    each c in comments
+      .comment
+        h4= c.name
+        p= c.message
+        form(action="/comments/delete" method="POST")
+          input(type="hidden" name="id" value=c.id)
+          button.btn.secondary(type="submit") Delete
